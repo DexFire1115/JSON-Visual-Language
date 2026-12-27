@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   version="1.1"
+   id="svg3074"
+   sodipodi:docname="hat.svg"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   width="234.64101"
+   height="73.5"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <defs
+     id="defs3078" />
+  <sodipodi:namedview
+     id="namedview3076"
+     pagecolor="#505050"
+     bordercolor="#ffffff"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="1"
+     inkscape:deskcolor="#505050"
+     showgrid="false"
+     inkscape:zoom="3.0523443"
+     inkscape:cx="109.26028"
+     inkscape:cy="28.502683"
+     inkscape:window-width="1434"
+     inkscape:window-height="752"
+     inkscape:window-x="1945"
+     inkscape:window-y="130"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="g3070" />
+  <xhtml:style>
+    .blocklyText {
+        fill: #FFFFFF;
+        font-family: &quot;Helvetica Neue&quot;, Helvetica, sans-serif;
+        font-size: 12pt;
+        font-weight: 500;
+    }
+    .blocklyNonEditableText&gt;text, .blocklyEditableText&gt;text {
+        fill: #575E75;
+    }
+    .blocklyDropdownText {
+        fill: #FFFFFF !important;
+    }
+    </xhtml:style>
+  <g
+     class="blocklyBlockCanvas"
+     transform="translate(-139.81889,-42.246133)"
+     id="g3072">
+    <g
+       data-id="4G@*2*jf2%00Lc!/AE1`"
+       class="blocklyDraggable"
+       data-shapes="hat"
+       data-category="events"
+       transform="translate(139.99889,60.246133)"
+       id="g3070">
+      <path
+         class="blocklyPath blocklyBlockBackground"
+         stroke="#cc9900"
+         fill="#ffbf00"
+         fill-opacity="1"
+         d="m 0.32,-1 c 25,-22 71,-22 96,0 h 133.64062 a 4,4 0 0 1 4,4 v 40 a 4,4 0 0 1 -4,4 H 48.32 v 0 c -2,0 -3,1 -4,2 l -4,4 c -1,1 -2,2 -4,2 h -12 c -2,0 -3,-1 -4,-2 l -4,-4 c -1,-1 -2,-2 -4,-2 h -8 a 4,4 0 0 1 -4,-4 z"
+         id="path3046" />
+      <path
+         class="blocklyPath"
+         style="visibility:hidden"
+         d=""
+         fill="#cc9900"
+         id="path3068" />
+    </g>
+  </g>
+</svg>

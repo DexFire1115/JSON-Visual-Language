@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://de6injmxg6d1j"]
+
+[ext_resource type="Script" uid="uid://dgwdx2pmc0vfi" path="res://Blocks/block_label.gd" id="1_e5nhv"]
+
+[node name="BlockLabel" type="Label" unique_id=1823736861]
+offset_right = 1.0
+offset_bottom = 23.0
+text = "Sample Text"
+script = ExtResource("1_e5nhv")

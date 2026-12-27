@@ -1,0 +1,62 @@
+{
+	"statement": {
+		"file": "res://Assets/statement.svg",
+		"patch_margins": {
+			"left": 48,
+			"top": 11,
+			"right": 3,
+			"bottom": 13
+		},
+		"contents_margins": {
+			"left": 3,
+			"top": 11,
+			"right": 3,
+			"bottom": 13
+		}
+	},
+	"reporter": {
+		"file": "res://Assets/reporter.svg",
+		"patch_margins": {
+			"left": 21,
+			"top": 21,
+			"right": 21,
+			"bottom": 21
+		},
+		"contents_margins": {
+			"left": 2,
+			"top": 2,
+			"right": 2,
+			"bottom": 2
+		}
+	},
+	"input": {
+		"file": "res://Assets/input.svg",
+		"patch_margins": {
+			"left": 17,
+			"top": 17,
+			"right": 17,
+			"bottom": 17
+		},
+		"contents_margins": {
+			"left": 1,
+			"top": 1,
+			"right": 1,
+			"bottom": 1
+		}
+	},
+	"hat": {
+		"file": "res://Assets/hat.svg",
+		"patch_margins": {
+			"left": 98,
+			"top": 20,
+			"right": 4,
+			"bottom": 12
+		},
+		"contents_margins": {
+			"left": 3,
+			"top": 19,
+			"right": 3,
+			"bottom": 11
+		}
+	}
+}

@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://dpau33i5k07au"]
+
+[ext_resource type="Script" uid="uid://db4j6w665b684" path="res://Blocks/statement.gd" id="1_kyd51"]
+[ext_resource type="Texture2D" uid="uid://cggh7jmggsvnn" path="res://Assets/statement.svg" id="2_kyd51"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_2em6v"]
+
+[node name="Statement" type="PanelContainer" unique_id=1591758441]
+theme_override_styles/panel = SubResource("StyleBoxEmpty_2em6v")
+script = ExtResource("1_kyd51")
+
+[node name="Block" type="NinePatchRect" parent="." unique_id=718791611]
+layout_mode = 2
+texture = ExtResource("2_kyd51")
+region_rect = Rect2(0, 0, 150, 57)
+
+[node name="Contents" type="HBoxContainer" parent="." unique_id=678385164]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="LeftMargin" type="Control" parent="Contents" unique_id=1572986842]
+custom_maximum_size = Vector2(0, 0)
+layout_mode = 2
+
+[node name="Rows" type="VBoxContainer" parent="Contents" unique_id=1852739421]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 0
+
+[node name="TopMargin" type="Control" parent="Contents/Rows" unique_id=1965996420]
+custom_maximum_size = Vector2(0, 0)
+layout_mode = 2
+
+[node name="Elements" type="HBoxContainer" parent="Contents/Rows" unique_id=1589823259]
+layout_mode = 2
+
+[node name="BottomMargin" type="Control" parent="Contents/Rows" unique_id=1511389457]
+custom_maximum_size = Vector2(0, 0)
+layout_mode = 2
+
+[node name="RightMargin" type="Control" parent="Contents" unique_id=163815447]
+custom_maximum_size = Vector2(0, 0)
+layout_mode = 2
